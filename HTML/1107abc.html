@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>긴 HTML 코드 예시 웹페이지</title>
+    <style>
+        /* CSS는 HTML의 일부로 포함되었으며, 실제로는 별도 파일로 분리하는 것이 좋습니다. */
+        body {
+            font-family: sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+        }
+        header {
+            background: #333;
+            color: #fff;
+            padding-top: 10px;
+            min-height: 70px;
+            border-bottom: #0779e4 3px solid;
+        }
+        header a {
+            color: #fff;
+            text-decoration: none;
+            text-transform: uppercase;
+            font-size: 16px;
+        }
+        header ul {
+            padding: 0;
+            list-style: none;
+        }
+        header li {
+            display: inline;
+            padding: 0 20px 0 20px;
+        }
+        header #branding {
+            float: left;
+        }
+        header #branding h1 {
+            margin: 0;
+        }
+        header nav {
+            float: right;
+            margin-top: 10px;
+        }
+        main {
+            padding: 20px 0;
+        }
+        .main-content {
+            float: left;
+            width: 70%;
+        }
+        aside {
+            float: right;
+            width: 25%;
+            padding: 15px;
+            background: #fff;
+            border: 1px solid #ccc;
+        }
+        .article-summary {
+            background: #fff;
+            padding: 15px;
+            margin-bottom: 15px;
+            border: #ccc 1px solid;
+        }
+        footer {
+            background: #333;
+            color: #fff;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 20px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+        table, th, td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div id="branding">
+                <h1>긴 코드 예시 웹페이지</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#home">홈</a></li>
+                    <li><a href="#about">소개</a></li>
+                    <li><a href="#services">서비스</a></li>
+                    <li><a href="#contact">연락처</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <main>
+            <div class="main-content">
+                <section id="home">
+                    <h2>환영합니다</h2>
+                    <p>이 페이지는 HTML의 다양한 태그와 긴 코드 구성을 보여주기 위한 예시입니다. 시맨틱 요소를 활용하여 구조화된 웹 문서를 작성하는 방법을 학습할 수 있습니다.</p>
+                </section>
+
+                <section id="about">
+                    <h2>소개</h2>
+                    <p>HTML은 웹 페이지와 그 내용을 구조화하기 위해 사용하는 코드입니다. 텍스트, 이미지, 링크 등을 포함하여 웹을 구성하는 가장 기초적인 구성 요소입니다.</p>
+                    <ul>
+                        <li>HTML: 웹의 기본 구조 담당</li>
+                        <li>CSS: 디자인 및 스타일링 담당</li>
+                        <li>JavaScript: 동적 기능 구현 담당</li>
+                    </ul>
+                </section>
+
+                <section id="services">
+                    <h2>서비스</h2>
+                    <article class="article-summary">
+                        <h3>서비스 1</h3>
+                        <p>첫 번째 서비스에 대한 상세한 설명이 들어가는 부분입니다. 단락을 나누기 위해 `<p>` 태그를 사용하며, 여러 줄의 텍스트를 포함할 수 있습니다.</p>
+                    </article>
+                    <article class="article-summary">
+                        <h3>서비스 2</h3>
+                        <p>두 번째 서비스에 대한 설명입니다. 이처럼 독립적이고 자체 포함된 콘텐츠는 `<article>` 태그로 묶을 수 있습니다.</p>
+                    </article>
+                </section>
+                
+                <section id="data-table">
+                    <h2>데이터 테이블 예시</h2>
+                    <table>
+                        <caption>제품 정보</caption>
+                        <thead>
+                            <tr>
+                                <th>제품명</th>
+                                <th>가격</th>
+                                <th>재고 수량</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>노트북</td>
+                                <td>1,000,000원</td>
+                                <td>50개</td>
+                            </tr>
+                            <tr>
+                                <td>스마트폰</td>
+                                <td>800,000원</td>
+                                <td>120개</td>
+                            </tr>
+                            <tr>
+                                <td>키보드</td>
+                                <td>50,000원</td>
+                                <td>300개</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </section>
+            </div>
+
+            <aside>
+                <h3>사이드바</h3>
+                <p>여기에는 주요 콘텐츠와는 별도의 콘텐츠(예: 관련 링크, 광고 등)가 들어갑니다. `<aside>` 태그는 주로 사이드바를 정의할 때 사용됩니다.</p>
+            </aside>
+        </main>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 긴 코드 예시 웹페이지. 모든 권리 보유.</p>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewpoint" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+    </head>
+    <body>
+
+    </body>  
+    <script>
+        //변수 n을 2로 초기화합니다. n은 곱셈을 할 '단'을 나타냄
+        let n = 2 
+
+        // n이 10보다 작을 때 까지 반복(2단~ 9단)
+        while(n<10){
+
+            // 현재 몇 단인지 출력
+            document.write(n+"단 곱셈<br>")
+            
+            // 변수 s에 1로 초기화, s는 곱하는 나타냄
+            let s = 1
+
+            // s가 10보다 작을떄까지 반복(1~9까지 곱셈)
+            while(s<10){
+                
+                //단 출력
+                document.write(n + "x" + s +"="+ (s*n)+"<br>")
+                // s의 값을 1 증가시켜 다음 곱셈도 나오도록 
+                s = s+1
+                
+            }
+            // 줄바꿈
+            document.write("<br>")
+            
+            // n에 1증가 시켜 다음 단으로 넘어가도록
+            n=n+1
+
+        }
+    
+   </script>
+</html>

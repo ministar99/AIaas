@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewpoint" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+    </head>
+    <body>
+
+    </body>  
+    <script>
+//소수 구하기 코드
+     var p = 4
+
+
+     while(p<=1000){ //p가 1000이하일때까지만 반복
+    
+        var i =2; //i는 p를 나누는 수로 2부터 시작
+        while(i<p){ //i가 p보다 작을때까지만 반복
+            if(p%i==0){
+                var prime = false;
+                break;
+            }
+            else{
+                var prime = true;
+                
+            }
+            i++
+        }
+        if(prime==true){
+
+            document.write(p+" ")
+            
+        }
+        p++
+        
+    
+    }
+     
+    </script>
+
+    </html>

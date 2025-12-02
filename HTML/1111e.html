@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewpoint" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+    </head>
+    <body>
+
+    </body>  
+    <script>
+        let i=2;
+        while(i<10){
+            doStep(i);
+            i++;
+        }
+
+        function doStep(x){
+            let j=1;
+            while(j<10){
+                let line = doPrint(x,j);
+                document.write(line);
+                j++
+            }
+        }
+        function doPrint(a,b){
+
+            let str = a+" x "+b+"="+(a*b)+"<br>"
+            return str;
+        }
+    </script>
+
+    </html>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewpoint" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+    </head>
+    <style>
+        table{
+            border-collapse: collapse;
+        }
+        td, th{
+            border: 1px solid black;
+        }
+    </style>
+    <body>
+        <table>
+
+            <thead>
+                <tr>
+                    <th>
+                        이름
+                    </th>
+                    <th>
+                        성별
+                    </th>
+                    <th>번호</th>
+                </tr>
+            </thead>
+            <tbody>
+
+            </tbody>
+        </table>
+    </body>  
+    <script>
+    let array = [];
+
+    while(true){
+         let name = prompt('이름을 입력하세요 :')
+         let gender = prompt('성별을 입력하세요 :')
+         let number = prompt('번호를 입력하세요 :')
+        console.log(name);
+        console.log(gender);
+        console.log(number);
+
+       
+        if(name.trim() == '' && gender.trim() == '' && number.trim() == ''){
+            console.log("조건문 성립함")
+            break;
+        }
+
+        var obj =[{
+            name : name,
+            gender : gender,
+            number : number
+        }]; 
+    }
+
+    //object자료형
+    // === , == 이거 차이
+    //array[0].name. array.name[0]
+
+
+    array.push(obj);
+    console.log(array);
+
+    array.map(person => {
+           document.write(`
+                <tr>
+                    <td>
+                        ${array.name}
+                    </td>
+               
+                    <td>
+                        ${array.gender}
+                    </td>
+                
+                    <td>
+                        ${array.number}
+                    </td>
+                </tr>
+    
+    `)
+    })
+    document.write("</table>");
+
+     
+   
+
+    // let table = "<table><tr><th>이름</th><th>성별</th><th>전화번호</th></tr>"
+    //      table += ar.map(p =>
+    //     `<tr><td>${p.name}</td><td>${p.gender}</td><td>${p.mobile}</td></tr>`
+    //   ).join('');
+    //   table += "</table>";
+
+
+    
+
+    </script>
+
+    </html>

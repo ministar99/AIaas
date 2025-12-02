@@ -1,0 +1,19 @@
+<script>
+var ar = ['Hello', 'World', 'Good', 'Morning', 'Vietnam', 'Jurasic', 'Park']
+
+    for(let i=0; i <=ar.length; i++){
+
+        for(let j=i+1; j<=ar.length; j++){
+
+            if(ar[i]>ar[j]){
+                let temp = ar[j];
+                ar[j]=ar[i];
+                ar[i] = temp;
+
+            }
+        }
+
+    }
+    document.write(ar)
+
+</script>

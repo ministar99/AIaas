@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewpoint" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+    </head>
+    <body>
+
+    </body>  
+    <script>
+    let a = parseInt(prompt("a를 입력하세요"))
+    let b = parseInt(prompt("b를 입력하세요"))
+    let c = parseInt(prompt("c를 입력하세요"))
+
+    if(a==0){
+        alert("오류입니다")
+    }
+
+    var math = b*b - (4*a*c)
+    if(math<0){
+        alert("근을 구할 수 가 없습니다.")
+    }else{
+        var x1 = (-b + Math.sqrt(math))/(2*a)
+        var x2 = (-b - Math.sqrt(math))/(2*a)
+    }
+    document.write("a : " + a + "<br>")
+    document.write("b : " + b + "<br>")
+    document.write("c : " + c + "<br>")
+    document.write("x1 : " + x1+"<br>")
+    document.write("x2 : " + x2)
+
+   
+
+    </script>
+
+    </html>

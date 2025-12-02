@@ -1,0 +1,26 @@
+<!DOCTYPE>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewpoint" content="width=device-width, initial-scale=1.0">
+        <title>table drawing</title>
+    </head>
+    <style>
+        th,td{
+            border: 1px solid blue;
+        }
+    </style>
+    <body>
+        <table style="border-collapse: collapse">
+            <thead>
+                <tr><th>이름</th><th>고향</th><th>현거주지</th><th>성별</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>John</td><td colspan="2">NY</td><td>남성</td></tr>
+                <tr><td>Jane</td><td>LA</td><td>LV</td><td rowspan="2">여성</td></tr>
+                <tr><td>Johanson</td><td>NY</td><td>MI</td></tr>
+                <tr><td>Jason</td><td colspan="2">SF</td><td>남성</td></tr>
+            </tbody>
+        </table>
+    </body>
+</html>

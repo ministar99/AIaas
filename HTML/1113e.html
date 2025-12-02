@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>Document</title>
+</head>
+ <style>
+        table.mytable{
+            border-collapse: collapse;
+        }
+        table.myTable th, table.myTable td{
+            border: 1px solid black;
+        }
+    </style>
+<body>
+</body>
+<script>
+  let array = [];
+
+  while (true) {
+    let name = prompt('이름을 입력하세요 :');
+    let gender = prompt('성별을 입력하세요 :');
+    let number = prompt('번호를 입력하세요 :');
+
+    
+    if (name.trim() == '' || gender.trim() == '' || number.trim() == '') {
+      break;
+    }
+
+    
+    var obj = {
+      name: name,
+      gender: gender,
+      number: number
+    };
+
+    //object자료형
+    // === , == 이거 차이
+    //array[0].name. array.name[0]
+    
+    array.push(obj);
+  }
+
+  document.write("<table class='myTable'>");
+  document.write("<tr><th>이름</th><th>성별</th><th>모바일</th></tr>");
+
+  
+  array.map(item => {
+    document.write(`
+      <tr>
+        <td>${item.name}</td>
+        <td>${item.gender}</td>
+        <td>${item.number}</td>
+      </tr>
+    `);
+  });
+
+  
+  document.write("</table>");
+</script>
+</html>
