@@ -1,0 +1,94 @@
+/* 전체 컨테이너: 배경은 밝게, 입체감은 얕게 */
+.write-container {
+    max-width: 700px;
+    margin: 50px auto;
+    padding: 35px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08); /* 부드러운 그림자 */
+    border: 1px solid #eee;
+}
+
+/* 제목 스타일: 깔끔하고 시원한 네온 컬러 */
+.write-container h2 {
+    text-align: center;
+    color: #00bcd4; /* 청록색 네온 컬러 */
+    margin-bottom: 40px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    text-shadow: 0 0 5px rgba(0, 188, 212, 0.5); /* 미세한 네온 빛 */
+}
+
+/* 라벨 스타일 */
+.write-form label {
+    display: block;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #333;
+    font-size: 16px;
+}
+
+/* 입력 필드 (제목, 내용) */
+.write-form input[type="text"],
+.write-form textarea {
+    width: 100%;
+    padding: 12px;
+    background-color: #f9f9f9; /* 입력 필드 배경을 약간 어둡게 */
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box; 
+    font-size: 15px;
+    transition: all 0.3s;
+}
+
+/* 포커스 시 네온 테두리 강조 */
+.write-form input[type="text"]:focus,
+.write-form textarea:focus {
+    border-color: #00bcd4; /* 네온 컬러 테두리 */
+    box-shadow: 0 0 8px rgba(0, 188, 212, 0.7); /* 빛나는 그림자 */
+    background-color: #ffffff;
+    outline: none;
+}
+
+/* 버튼 그룹 */
+.button-group-write {
+    text-align: center;
+    padding-top: 30px;
+}
+
+/* 버튼 공통 스타일 */
+.btn-submit, .btn-cancel {
+    padding: 12px 30px;
+    border: none;
+    border-radius: 25px; /* 알약 형태 버튼 */
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 700;
+    margin: 0 10px;
+    transition: all 0.3s ease-in-out;
+}
+
+/* 등록 버튼 (네온 액센트 컬러) */
+.btn-submit {
+    background-color: #00bcd4; 
+    color: white;
+    box-shadow: 0 4px 15px rgba(0, 188, 212, 0.4);
+}
+
+.btn-submit:hover {
+    background-color: #00acc1;
+    box-shadow: 0 6px 20px rgba(0, 188, 212, 0.6);
+    transform: translateY(-2px);
+}
+
+/* 취소 버튼 (보조 컬러) */
+.btn-cancel {
+    background-color: #bdbdbd; 
+    color: #424242;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.btn-cancel:hover {
+    background-color: #9e9e9e;
+}
